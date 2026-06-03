@@ -1,0 +1,20 @@
+{
+  "name": "eventorg",
+  "version": "1.0.0",
+  "description": "An event organization webapp.",
+  "homepage": "https://github.com/Luffy-D-Zoro/eventorg#readme",
+  "bugs": {
+    "url": "https://github.com/Luffy-D-Zoro/eventorg/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luffy-D-Zoro/eventorg.git"
+  },
+  "license": "ISC",
+  "author": "Open Source",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
